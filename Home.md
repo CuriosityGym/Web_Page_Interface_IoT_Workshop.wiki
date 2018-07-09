@@ -1,8 +1,8 @@
 # Welcome to the IoT Workshop!
 
 ## How to open the Web page
-1. Connect the micro USB cable to Wemos(ESP8266) device.
-2. Connect your laptop/mobile to given Wemos(ESP8266) device.
+1. Power On the Wemos(ESP8266) using micro USB cable.
+2. Connect your laptop/mobile's WiFi  to given Wemos(ESP8266) device.
 3. Once your laptop/mobile is connected to Wemos(ESP8266), open a web browser on your laptop/mobile and type 192.168.4.1 in search box and press enter.
 4. Now a configuration web page will open.
 5. To use web page to configure Wemos(ESP8266), you will need the account on Blynk and IFTTT platforms.
